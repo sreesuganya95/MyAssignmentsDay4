@@ -1,10 +1,32 @@
 //divisble by 5 from 1 to 50
 
-for (i = 0; i<=50; i++) {
+/*for (i = 0; i<=50; i++) {
     
 if (i%5===0) {
 
     console.log(i);
        
 }
+}*/
+
+
+//Classroom Assignment: var vs let vs const 
+
+const browserName = "Chrome";
+
+function getBrowserVersion() {
+
+    if (browserName === "Chrome") {
+
+        var browserVersion = 120;
+
+        console.log("Inside if block:", browserVersion);
+
+    }
+
+    console.log("Outside if block:", browserVersion);
+
 }
+
+getBrowserVersion();
+
